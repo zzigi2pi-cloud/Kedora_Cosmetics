@@ -1,0 +1,11 @@
+kedora-cosmetics/
+│
+├── index.html
+├── about.html
+├── products.html
+├── contact.html
+├── images/
+│    ├── glowcream.jpeg
+│    ├── hotchoco.jpeg
+│    ├── soap.jpeg
+│    └── sunscreen.jpeg
